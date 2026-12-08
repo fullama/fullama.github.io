@@ -1,90 +1,79 @@
-title: fullam.net
-name: Anthony Fullam
-email:
-description: "Personal website of Anthony Fullam."
-twitter_username: Fullam_Anthony
-github_username: fullama
-minimal_mistakes_skin: default
-search: true
-words_per_minute: 200
-
-# Build settings
-markdown: kramdown
-remote_theme: mmistakes/minimal-mistakes
-# Outputting
-permalink: /:categories/:title/
+title: Anthony Fullam
+tagline: Bioinformatics software engineer, EMBL Heidelberg
+description: >-
+  Bioinformatics software engineer at EMBL Heidelberg. I build planetary-scale microbiome
+  resources (proGenomes, SPIRE, VIRE) and genome quality tools (GUNC).
+url: https://fullam.net
+lang: en_GB
 timezone: Europe/Berlin
+markdown: kramdown
+
+author:
+  name: Anthony Fullam
+  role: Senior Bioinformatics Software Engineer
+  place: EMBL Heidelberg
+  email:
+  cv:
+
+scholar:
+  url: https://scholar.google.com/citations?user=X2CsjEIAAAAJ
+  citations: "7,100"
+  as_of: December 2026
+
+links:
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=X2CsjEIAAAAJ
+  - label: ORCID
+    url: https://orcid.org/0000-0002-0884-8124
+  - label: GitHub
+    url: https://github.com/fullama
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/anthony-fullam
+  - label: Bluesky
+    url: https://bsky.app/profile/fullam.bsky.social
+  - label: Mastodon
+    url: https://techhub.social/@anthonyfullam
+    rel: me
+  - label: EMBL profile
+    url: https://www.embl.org/people/person/anthony-fullam
+
+twitter:
+  card: summary_large_image
+
+social:
+  name: Anthony Fullam
+  links:
+    - https://orcid.org/0000-0002-0884-8124
+    - https://github.com/fullama
+    - https://www.linkedin.com/in/anthony-fullam
+    - https://bsky.app/profile/fullam.bsky.social
+    - https://techhub.social/@anthonyfullam
+
+google_analytics: G-N2BC96R915
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 include:
   - _pages
 
-plugins:
-  - jekyll-sitemap
-  - jekyll-feed
-  - jemoji
-  - jekyll-include-cache
+collections:
+  projects:
+    output: true
+    permalink: /work/:name/
 
-
-author:
-  name             : "Anthony Fullam"
-  avatar           : "/assets/images/bio-photo.jpg"
-  bio              : "Bioinformatics Software Engineer"
-  location         : "Heidelberg, Germany"
-  email            :
-  links:
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/Fullam_Anthony"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/fullama/"
-    - label: "Orcid"
-      icon: "fab fa-fw fa-orcid"
-      url: "https://orcid.org/0000-0002-0884-8124"
-    - label: "Google Scholar"
-      icon: "fab fa-fw fa-google"
-      url: "https://scholar.google.com/citations?user=X2CsjEIAAAAJ"
-    - label: "LinkedIn"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/anthony-fullam/"
-
-footer:
-  links:
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/Fullam_Anthony"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/fullama/"
-    - label: "GitLab"
-      icon: "fab fa-fw fa-gitlab"
-      url: "https://git.embl.de/fullam"
+exclude:
+  - _scripts
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - CLAUDE.md
+  - LICENSE
 
 defaults:
-  # _pages
   - scope:
-      path: "_pages"
-      type: pages
+      type: projects
     values:
-      layout: single
-      author_profile: false
-
-# Analytics
-analytics:
-  provider               : "google-gtag"
-  google:
-    tracking_id          : "G-N2BC96R915"
-
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
-social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
-    - "https://www.linkedin.com/in/anthony-fullam/"
-    - "https://twitter.com/Fullam_Anthony"
-    - "https://github.com/fullama/"
-    - "fullam.net"
-    - "https://scholar.google.com/citations?user=X2CsjEIAAAAJ"
-    - "https://orcid.org/0000-0002-0884-8124"
-    - "https://pubmed.ncbi.nlm.nih.gov/?term=Anthony+fullam&sort=date"
+      layout: project
+      js: [atlas]

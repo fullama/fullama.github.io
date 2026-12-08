@@ -1,0 +1,12 @@
+{% assign p = include.project %}
+<article class="card">
+  <a class="card-link" href="{{ p.url | relative_url }}" aria-label="{{ p.title }} case study"></a>
+  <div class="card-visual">{% include visual.html project=p %}</div>
+  <div class="card-body">
+    <p class="card-role">{{ p.role }}</p>
+    <h3>{{ p.title }}</h3>
+    <p>{{ p.card }}</p>
+    <p class="card-stat"><strong>{{ p.stats[0].value }}</strong> {{ p.stats[0].label }}</p>
+    <span class="card-more">Read the case study</span>
+  </div>
+</article>

@@ -1,0 +1,312 @@
+[
+  {
+    "title": "VIRE: a metagenome-derived, planetary-scale virome resource with environmental context",
+    "authors": "Nishijima S*, Fullam A*, Schmidt TSB*, Kuhn M, Bork P",
+    "journal": "Nucleic Acids Res",
+    "year": 2026,
+    "date": "2026-01-01",
+    "doi": "10.1093/nar/gkaf1225",
+    "lead": true,
+    "review": false
+  },
+  {
+    "title": "proGenomes4: providing 2 million accurately and consistently annotated high-quality prokaryotic genomes",
+    "authors": "Fullam A, Letunic I, Maistrenko OM, …, Mende DR",
+    "journal": "Nucleic Acids Res",
+    "year": 2026,
+    "date": "2026-01-01",
+    "doi": "10.1093/nar/gkaf1208",
+    "lead": true,
+    "review": false
+  },
+  {
+    "title": "microntology: a lightweight, data-driven controlled vocabulary to describe earth's microbial habitats",
+    "authors": "Fullam A, Prasoodanan PKV, Kuhn M, Bork P, Schmidt TSB",
+    "journal": "Bioinformatics",
+    "year": 2026,
+    "date": "2026-06-01",
+    "doi": "10.1093/bioinformatics/btag343",
+    "lead": true,
+    "review": false
+  },
+  {
+    "title": "Metalog: curated and harmonised contextual data for global metagenomics samples",
+    "authors": "Kuhn M, Schmidt TSB, Ferretti P, …, Fullam A, …, Bork P",
+    "journal": "Nucleic Acids Res",
+    "year": 2026,
+    "date": "2026-01-01",
+    "doi": "10.1093/nar/gkaf1118",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "metaTraits: a large-scale integration of microbial phenotypic trait information",
+    "authors": "Podlesny D, Kim CY, Robbani SM, …, Fullam A, …, Bork P",
+    "journal": "Nucleic Acids Res",
+    "year": 2026,
+    "date": "2026-01-01",
+    "doi": "10.1093/nar/gkaf1241",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "<i>Lactococcus A</i> phages predict ACLF while <i>Enterococcus B</i> phages predict bacterial infection in decompensated cirrhosis",
+    "authors": "Van Espen L, Brol MJ, Close L, …, Fullam A, …, Matthijnssens J",
+    "journal": "JHEP Rep",
+    "year": 2026,
+    "date": "2026-01-01",
+    "doi": "10.1016/j.jhepr.2025.101622",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "Unbinned contigs expand known diversity in the global microbiome",
+    "authors": "Prasoodanan PKV, Maistrenko OM, Fullam A, …, Schmidt TSB",
+    "journal": "Nat Microbiol",
+    "year": 2026,
+    "date": "2026-05-01",
+    "doi": "10.1038/s41564-026-02314-6",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "Alcohol-related liver disease disrupts bile acid homeostasis and gut microbial bile acid metabolism",
+    "authors": "Keller MI, de Zawadzki A, Thiele M, …, Fullam A, …, Legido-Quigley C",
+    "journal": "JHEP Rep",
+    "year": 2026,
+    "date": "2026-07-01",
+    "doi": "10.1016/j.jhepr.2026.101848",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "proMGE2: a planetary-scale resource of mobile genetic elements in microbial (meta)genomes",
+    "authors": "Grekova A, Schudoma C, Letunic I, …, Fullam A, …, Khedkar S",
+    "journal": "Nucleic Acids Res",
+    "year": 2026,
+    "date": "2026-11-01",
+    "doi": "10.1093/nar/gkag1163",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "Fecal microbial load is a major determinant of gut microbiome variation and a confounder for disease associations",
+    "authors": "Nishijima S, Stankevic E, Aasmets O, …, Fullam A, …, Bork P",
+    "journal": "Cell",
+    "year": 2025,
+    "date": "2025-01-01",
+    "doi": "10.1016/j.cell.2024.10.022",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "SPIRE: a Searchable, Planetary-scale mIcrobiome REsource",
+    "authors": "Schmidt TSB*, Fullam A*, Ferretti P, …, Bork P",
+    "journal": "Nucleic Acids Res",
+    "year": 2024,
+    "date": "2024-01-01",
+    "doi": "10.1093/nar/gkad943",
+    "lead": true,
+    "review": false
+  },
+  {
+    "title": "Discovery of antimicrobial peptides in the global microbiome with machine learning",
+    "authors": "Santos-Júnior CD, Torres MDT, Duan Y, …, Fullam A, …, Coelho LP",
+    "journal": "Cell",
+    "year": 2024,
+    "date": "2024-07-01",
+    "doi": "10.1016/j.cell.2024.05.013",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "A catalog of small proteins from the global microbiome",
+    "authors": "Duan Y, Santos-Júnior CD, Schmidt TS, …, Fullam A, …, Coelho LP",
+    "journal": "Nat Commun",
+    "year": 2024,
+    "date": "2024-08-01",
+    "doi": "10.1038/s41467-024-51894-6",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "Terlipressin therapy is associated with increased risk of colonisation with multidrug-resistant bacteria in patients with decompensated cirrhosis",
+    "authors": "Mücke MM, Hernández-Tejero M, Gu W, …, Fullam A, …, Trebicka J",
+    "journal": "Aliment Pharmacol Ther",
+    "year": 2024,
+    "date": "2024-04-01",
+    "doi": "10.1111/apt.17899",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "proGenomes3: approaching one million accurately and consistently annotated high-quality prokaryotic genomes",
+    "authors": "Fullam A, Letunic I, Schmidt TSB, …, Mende DR",
+    "journal": "Nucleic Acids Res",
+    "year": 2023,
+    "date": "2023-01-01",
+    "doi": "10.1093/nar/gkac1078",
+    "lead": true,
+    "review": false
+  },
+  {
+    "title": "A faecal microbiota signature with high specificity for pancreatic cancer",
+    "authors": "Kartal E, Schmidt TSB, Molina-Montes E, …, Fullam A, …, Bork P",
+    "journal": "Gut",
+    "year": 2022,
+    "date": "2022-07-01",
+    "doi": "10.1136/gutjnl-2021-324755",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "Drivers and determinants of strain dynamics following fecal microbiota transplantation",
+    "authors": "Schmidt TSB, Li SS, Maistrenko OM, …, Fullam A, …, Bork P",
+    "journal": "Nat Med",
+    "year": 2022,
+    "date": "2022-09-01",
+    "doi": "10.1038/s41591-022-01913-0",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "GUNC: detection of chimerism and contamination in prokaryotic genomes",
+    "authors": "Orakov A*, Fullam A*, Coelho LP, Khedkar S, Szklarczyk D, Mende DR, Schmidt TSB, Bork P",
+    "journal": "Genome Biol",
+    "year": 2021,
+    "date": "2021-06-01",
+    "doi": "10.1186/s13059-021-02393-0",
+    "lead": true,
+    "review": false
+  },
+  {
+    "title": "A Previously Undescribed Highly Prevalent Phage Identified in a Danish Enteric Virome Catalog",
+    "authors": "Van Espen L, Bak EG, Beller L, …, Fullam A, …, Matthijnssens J",
+    "journal": "mSystems",
+    "year": 2021,
+    "date": "2021-10-01",
+    "doi": "10.1128/msystems.00382-21",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "Genomic landscape and chronological reconstruction of driver events in multiple myeloma",
+    "authors": "Maura F, Bolli N, Angelopoulos N, …, Fullam A, …, Campbell PJ",
+    "journal": "Nat Commun",
+    "year": 2019,
+    "date": "2019-08-01",
+    "doi": "10.1038/s41467-019-11680-1",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "DDX3 directly facilitates IKKα activation and regulates downstream signalling pathways",
+    "authors": "Fullam A, Gu L, Höhn Y, Schröder M",
+    "journal": "Biochem J",
+    "year": 2018,
+    "date": "2018-11-01",
+    "doi": "10.1042/bcj20180163",
+    "lead": true,
+    "review": false
+  },
+  {
+    "title": "Genomic patterns of progression in smoldering multiple myeloma",
+    "authors": "Bolli N, Maura F, Minvielle S, …, Fullam A, …, Munshi N",
+    "journal": "Nat Commun",
+    "year": 2018,
+    "date": "2018-08-01",
+    "doi": "10.1038/s41467-018-05058-y",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "Rearrangement bursts generate canonical gene fusions in bone and soft tissue tumors",
+    "authors": "Anderson ND, de Borja R, Young MD, …, Fullam A, …, Shlien A",
+    "journal": "Science",
+    "year": 2018,
+    "date": "2018-08-01",
+    "doi": "10.1126/science.aam8419",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "Biological and prognostic impact of APOBEC-induced mutations in the spectrum of plasma cell dyscrasias and multiple myeloma cell lines",
+    "authors": "Maura F, Petljak M, Lionetti M, …, Fullam A, …, Bolli N",
+    "journal": "Leukemia",
+    "year": 2018,
+    "date": "2018-04-01",
+    "doi": "10.1038/leu.2017.345",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "Somatic mutations reveal asymmetric cellular dynamics in the early human embryo",
+    "authors": "Ju YS, Martincorena I, Gerstung M, …, Fullam A, …, Stratton MR",
+    "journal": "Nature",
+    "year": 2017,
+    "date": "2017-03-01",
+    "doi": "10.1038/nature21703",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "DDX3 directly regulates TRAF3 ubiquitination and acts as a scaffold to co-ordinate assembly of signalling complexes downstream from MAVS",
+    "authors": "Gu L, Fullam A, McCormack N, Höhn Y, Schröder M",
+    "journal": "Biochem J",
+    "year": 2017,
+    "date": "2017-02-01",
+    "doi": "10.1042/bcj20160956",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "High burden and pervasive positive selection of somatic mutations in normal human skin",
+    "authors": "Martincorena I, Roshan A, Gerstung M, …, Fullam A, …, Campbell PJ",
+    "journal": "Science",
+    "year": 2015,
+    "date": "2015-05-01",
+    "doi": "10.1126/science.aaa6806",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "Frequent somatic transfer of mitochondrial DNA into the nuclear genome of human cancer cells",
+    "authors": "Ju YS, Tubio JM, Mifsud W, …, Fullam A, …, Stratton MR",
+    "journal": "Genome Res",
+    "year": 2015,
+    "date": "2015-06-01",
+    "doi": "10.1101/gr.190470.115",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "Extensive transduction of nonrepetitive DNA mediated by L1 retrotransposition in cancer genomes",
+    "authors": "Tubio JMC, Li Y, Ju YS, …, Fullam A, …, Campbell PJ",
+    "journal": "Science",
+    "year": 2014,
+    "date": "2014-08-01",
+    "doi": "10.1126/science.1251343",
+    "lead": false,
+    "review": false
+  },
+  {
+    "title": "DExD/H-box RNA helicases as mediators of anti-viral innate immunity and essential host factors for viral replication",
+    "authors": "Fullam A, Schröder M",
+    "journal": "Biochim Biophys Acta",
+    "year": 2013,
+    "date": "2013-08-01",
+    "doi": "10.1016/j.bbagrm.2013.03.012",
+    "lead": true,
+    "review": true
+  },
+  {
+    "title": "Human DEAD box helicase 3 couples IκB kinase ε to interferon regulatory factor 3 activation",
+    "authors": "Gu L, Fullam A, Brennan R, Schröder M",
+    "journal": "Mol Cell Biol",
+    "year": 2013,
+    "date": "2013-05-01",
+    "doi": "10.1128/mcb.01603-12",
+    "lead": false,
+    "review": false
+  }
+]

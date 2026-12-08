@@ -1,0 +1,39 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+js: [pubs]
+---
+{% assign pubs = site.data.publications %}
+{% assign cites = site.data.citations.by_year %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>Publications</h1>
+    <p>{{ pubs.size }} peer-reviewed papers, cited over {{ site.scholar.citations }} times on <a href="{{ site.scholar.url }}">Google Scholar</a>.</p>
+    <figure class="cite-chart" aria-label="Citations per year">
+      <ol>
+        {% assign max = 0 %}{% for c in cites %}{% if c[1] > max %}{% assign max = c[1] %}{% endif %}{% endfor %}
+        {% for c in cites %}
+        <li style="--h: {{ c[1] | times: 100 | divided_by: max }}%"><span class="n">{{ c[1] }}</span><span class="y">{{ c[0] | slice: 2, 2 }}</span></li>
+        {% endfor %}
+      </ol>
+      <figcaption>Citations per year, {{ site.data.citations.as_of | date: "%B %Y" }}</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="all-pubs">
+  <div class="wrap">
+    <div class="pub-controls" role="group" aria-label="Filter">
+      <button type="button" data-show="all" aria-pressed="true">All papers</button>
+      <button type="button" data-show="lead" aria-pressed="false">First author</button>
+      <p class="key"><span class="lead-mark" aria-hidden="true"></span>Papers I led. * Equal contribution.</p>
+    </div>
+    {% assign years = pubs | group_by: "year" %}
+    {% for y in years %}
+    <div class="year-group">
+      <h2 class="year">{{ y.name }}</h2>
+      {% include paper-list.html papers=y.items %}
+    </div>
+    {% endfor %}
+  </div>
+</section>

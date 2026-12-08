@@ -1,0 +1,9 @@
+<ol class="papers">
+  {% for p in include.papers %}
+  <li{% if p.lead %} class="lead"{% endif %}>
+    <a class="paper-title" href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>
+    <span class="authors">{{ p.authors | replace: "Fullam A", "<strong>Fullam A</strong>" }}</span>
+    <span class="journal">{{ p.journal }}{% if include.year %}, {{ p.year }}{% endif %}</span>{% if p.review %} <span class="tag">Review</span>{% endif %}
+  </li>
+  {% endfor %}
+</ol>

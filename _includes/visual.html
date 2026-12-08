@@ -1,0 +1,44 @@
+{% assign p = include.project %}
+{% case p.visual %}
+{% when "atlas" %}
+<div class="atlas-stage{% if include.large %} is-large{% endif %}" data-filter="{{ p.map }}"{% if include.large %} data-interactive{% endif %}>
+  {% include world-land.svg %}
+  <canvas role="img" aria-label="World map of SPIRE sampling sites{% if p.map == 'viruses' %} with viral genomes{% endif %}"></canvas>
+  {% if include.large %}<p class="atlas-year" aria-hidden="true" hidden></p><div class="tip" role="status" hidden></div>{% endif %}
+</div>
+{% when "growth" %}
+<svg class="growth" viewBox="0 0 320 180" role="img" aria-label="proGenomes size: 87,000 genomes in version 2, 907,388 in version 3, nearly 2 million in version 4">
+  <g class="bar"><rect x="20" y="152" width="70" height="8"/><text class="v" x="55" y="142">87k</text><text class="k" x="55" y="176">v2</text></g>
+  <g class="bar"><rect x="125" y="88" width="70" height="72"/><text class="v" x="160" y="78">907k</text><text class="k" x="160" y="176">v3</text></g>
+  <g class="bar hot"><rect x="230" y="12" width="70" height="148"/><text class="v" x="265" y="34">~2M</text><text class="k" x="265" y="176">v4</text></g>
+</svg>
+{% when "terminal" %}
+<div class="terminal" role="img" aria-label="Example SPIRE API request and response">
+  <p class="term-bar"><i></i><i></i><i></i></p>
+<pre><code><span class="prompt">$</span> curl spire.embl.de/api/v1/summary\
+    ?group_by=environmental_package&amp;environment=soil
+
+<span class="punct">{</span>
+  <span class="key">"total_samples"</span>: <span class="num">6494</span>,
+  <span class="key">"total_studies"</span>: <span class="num">103</span>,
+  <span class="key">"groups"</span>: [
+    { <span class="key">"value"</span>: <span class="str">"soil"</span>,     <span class="key">"samples"</span>: <span class="num">3573</span> },
+    { <span class="key">"value"</span>: <span class="str">"sediment"</span>, <span class="key">"samples"</span>: <span class="num">615</span> },
+    …
+<span class="punct">}</span>
+
+<span class="comment"># MCP tools</span>
+list_fields  field_values  find_environments  find_taxa
+summarize  find_studies  find_samples</code></pre>
+</div>
+{% when "chimera" %}
+<div class="chimera">{% include genome-map.svg %}</div>
+{% when "terms" %}
+<ol class="terms" aria-label="Example microntology term path">
+  <li>host-associated</li>
+  <li>animal host</li>
+  <li>mammalian host</li>
+  <li>digestive tract</li>
+  <li>intestine</li>
+</ol>
+{% endcase %}

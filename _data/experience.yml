@@ -1,0 +1,59 @@
+- dates: 2019 – now
+  start: 2019-05
+  end: now
+  short: EMBL
+  title: Senior Bioinformatics Software Engineer
+  org: EMBL Heidelberg, Bork group
+  url: https://www.bork.embl.de/
+  text: >-
+    I lead the engineering behind the group’s planetary-scale microbiome resources: the
+    pipelines that process public sequencing data at scale, the databases that hold the
+    results, and the websites and APIs people use to search them.
+  highlights:
+    - Grew proGenomes from 87,000 genomes (v2) to nearly 2 million (v4) as first author on versions 3 and 4.
+    - Co-led SPIRE, 99,146 metagenomes and 1.16 million new genomes, and its viral (VIRE) and eukaryotic (EIRE) layers.
+    - Designed and built the public REST API and MCP server that let scripts and AI assistants query SPIRE directly.
+    - Co-developed GUNC, now a standard check for chimeric genomes with 270+ citations.
+    - First author of microntology, the habitat vocabulary used to annotate 305,626 metagenomes.
+
+- dates: 2017 – 2019
+  start: 2017-05
+  end: 2019-04
+  short: DKFZ
+  title: Bioinformatician
+  org: German Cancer Research Center (DKFZ), Genomics and Proteomics Core Facility
+  url: https://www.dkfz.de/
+  text: >-
+    Bioinformatics for the centre’s genomics core facility, supporting research groups
+    across DKFZ.
+  highlights:
+    - Analysed sequencing data for cancer research projects across the centre.
+    - Built and ran analysis workflows for the facility’s sequencing services.
+
+- dates: 2014 – 2017
+  start: 2014-03
+  end: 2017-04
+  short: Sanger
+  title: Postdoctoral Fellow
+  org: Wellcome Sanger Institute, Cancer Genome Project (Peter Campbell)
+  url: https://www.sanger.ac.uk/
+  text: >-
+    Moved from the wet lab into computational cancer genomics, analysing somatic
+    mutations in cancer and normal tissue.
+  highlights:
+    - Co-author on the Science 2015 study of somatic mutations in normal human skin, cited 1,500+ times.
+    - Co-author on studies of early embryonic cell lineages (Nature 2017), L1 retrotransposition (Science 2014) and gene fusions (Science 2018).
+    - Contributed to genomic studies of multiple myeloma progression (Nature Communications 2018, 2019).
+
+- dates: 2009 – 2013
+  start: 2009-09
+  end: 2013-12
+  short: PhD, Maynooth
+  title: PhD, molecular immunology
+  org: Maynooth University, Host–Pathogen Interaction Lab (Martina Schröder)
+  url: https://www.maynoothuniversity.ie/
+  text: >-
+    How the DEAD-box helicase DDX3 helps cells sense viruses and switch on the type I
+    interferon response.
+  highlights:
+    - First-author papers in Biochemical Journal and Biochimica et Biophysica Acta, plus co-authored work in Molecular and Cellular Biology.

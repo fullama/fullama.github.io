@@ -1,0 +1,65 @@
+---
+layout: default
+---
+{% assign p = page %}
+{% assign projects = site.projects | sort: "order" %}
+{% assign pubs = site.data.publications %}
+<article class="project">
+  <header class="project-head">
+    <div class="wrap">
+      <p class="back"><a href="{{ '/#work' | relative_url }}">All work</a></p>
+      <p class="eyebrow">{{ p.role }}</p>
+      <h1>{{ p.title }}</h1>
+      <p class="project-tagline">{{ p.tagline }}</p>
+    </div>
+  </header>
+  <div class="project-visual{% if p.visual == 'atlas' %} is-map{% endif %}">
+    {% include visual.html project=p large=true %}
+    {% if p.visual == "atlas" %}
+    <div class="wrap atlas-controls">
+      <div class="filters" role="group" aria-label="Show sites with samples that yielded">
+        <button type="button" data-filter="all" aria-pressed="{% if p.map == 'all' %}true{% else %}false{% endif %}">All samples <span>{{ site.data.atlas.samples }}</span></button>
+        <button type="button" data-filter="mags" aria-pressed="false">Genomes <span>{{ site.data.atlas.mags }}</span></button>
+        <button type="button" data-filter="viruses" aria-pressed="{% if p.map == 'viruses' %}true{% else %}false{% endif %}">Viruses <span>{{ site.data.atlas.viruses }}</span></button>
+        <button type="button" data-filter="eukaryotes" aria-pressed="false">Eukaryotes <span>{{ site.data.atlas.eukaryotes }}</span></button>
+      </div>
+      <ul class="legend">
+        <li><i class="t-human"></i>Human</li>
+        <li><i class="t-animal"></i>Animal</li>
+        <li><i class="t-env"></i>Soil, water and other</li>
+        <li><i class="t-ocean"></i>Ocean</li>
+      </ul>
+      <button type="button" class="replay">Replay 2000–2020</button>
+    </div>
+    {% endif %}
+  </div>
+  <div class="wrap">
+    <dl class="stats project-stats">
+      {% for s in p.stats %}<div><dt>{{ s.label }}</dt><dd>{{ s.value }}</dd></div>{% endfor %}
+    </dl>
+    <div class="project-grid">
+      <div class="prose">{{ content }}</div>
+      <aside class="project-side">
+        <h2>Built with</h2>
+        <ul class="chips">{% for s in p.stack %}<li>{{ s }}</li>{% endfor %}</ul>
+        <h2>Links</h2>
+        <ul class="side-links">{% for l in p.links %}<li><a href="{{ l.url }}">{{ l.text }}</a></li>{% endfor %}</ul>
+      </aside>
+    </div>
+    {% if p.papers.size > 0 %}
+    <section class="project-papers">
+      <h2>Papers</h2>
+      {% assign mine = "" | split: "" %}
+      {% for d in p.papers %}{% assign hit = pubs | where: "doi", d %}{% assign mine = mine | concat: hit %}{% endfor %}
+      {% include paper-list.html papers=mine year=true %}
+    </section>
+    {% endif %}
+    <nav class="project-nav" aria-label="More work">
+      {% for q in projects %}{% if q.url == p.url %}
+        {% assign prev_i = forloop.index0 | minus: 1 %}{% assign next_i = forloop.index0 | plus: 1 %}
+        {% if prev_i >= 0 %}{% assign prev = projects[prev_i] %}<a class="prev" href="{{ prev.url | relative_url }}"><span>Previous</span>{{ prev.title }}</a>{% endif %}
+        {% if next_i < projects.size %}{% assign next = projects[next_i] %}<a class="next" href="{{ next.url | relative_url }}"><span>Next</span>{{ next.title }}</a>{% endif %}
+      {% endif %}{% endfor %}
+    </nav>
+  </div>
+</article>

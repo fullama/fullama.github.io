@@ -1,0 +1,28 @@
+{% assign projects = site.projects | sort: "order" %}
+<section class="browser" id="career" aria-labelledby="career-title">
+  <div class="wrap section-head">
+    <h2 id="career-title">Career, as a genome browser</h2>
+    <p>Roles, resources, papers and citations on one timeline. Drag to pan, zoom in, and click anything for details.</p>
+  </div>
+  <div class="browser-panel">
+    <div class="toolbar">
+      <p class="locus" aria-live="polite"><span class="locus-name">fullam:</span><output></output></p>
+      <div class="zoom" role="group" aria-label="Zoom">
+        <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+        <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+        <button type="button" data-zoom="all">Whole career</button>
+      </div>
+    </div>
+    <div class="tracks"></div>
+    <div class="detail" aria-live="polite"></div>
+  </div>
+  <script type="application/json" id="track-data">
+    {
+      "roles": {{ site.data.experience | jsonify }},
+      "resources": [{% for p in projects %}{"name": {{ p.title | jsonify }}, "released": {{ p.released | jsonify }}, "summary": {{ p.tagline | jsonify }}, "role": {{ p.role | jsonify }}, "url": {{ p.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
+      "papers": {{ site.data.publications | jsonify }},
+      "citations": {{ site.data.citations.by_year | jsonify }},
+      "today": "{{ site.time | date: '%Y-%m-%d' }}"
+    }
+  </script>
+</section>

@@ -1,9 +1,0 @@
-main:
-  - title: "Work"
-    url: /#work
-  - title: "Publications"
-    url: /#publications
-  - title: "Skills"
-    url: /#skills
-  - title: "Experience"
-    url: /#experience

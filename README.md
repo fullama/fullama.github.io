@@ -1,5 +1,3 @@
-# Personal Website
+# fullam.net
 
-Based on Minimal Mistakes remote theme starter
-
-
+Source for my personal site. See CLAUDE.md for how it is built and updated.
