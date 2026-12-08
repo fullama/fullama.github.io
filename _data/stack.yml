@@ -1,0 +1,45 @@
+top: Researchers, scripts and AI assistants
+bottom: EMBL HPC and the de.NBI cloud
+layers:
+  - layer: AI
+    title: Make the data usable by AI
+    text: >-
+      An MCP server that lets assistants like Claude query SPIRE, VIRE and EIRE directly,
+      LLM pipelines for internal tasks such as triaging new literature, and AI coding
+      assistants as part of how I write and review code.
+    items: [Model Context Protocol, LLM pipelines, AI-assisted development]
+
+  - layer: Web
+    title: Build the sites people use
+    text: >-
+      The public SPIRE, VIRE and EIRE websites, where researchers browse, visualise and
+      download the data, plus the group's internal web pages, tools and dashboards.
+    items: [HTML, CSS, JavaScript, Data visualisation]
+
+  - layer: API
+    title: Design the interfaces
+    text: >-
+      A REST API over all three resources, with filters on every curated metadata field,
+      grouped summaries and TSV export, described by an OpenAPI spec.
+    items: [REST, OpenAPI, Python]
+
+  - layer: Data
+    title: Run the databases
+    text: >-
+      I administer the PostgreSQL database behind SPIRE, from schema design to curation
+      and access for the group, and the MongoDB stores behind our internal web pages.
+    items: [PostgreSQL, SQL, MongoDB]
+
+  - layer: Compute
+    title: Process public data at planetary scale
+    text: >-
+      Nextflow pipelines that take hundreds of thousands of metagenomes from raw reads to
+      annotated genomes, on the EMBL cluster and in the cloud through CLoWM.
+    items: [Nextflow, SLURM, CLoWM, Singularity, Docker, Conda]
+
+  - layer: Infra
+    title: Keep it all running
+    text: >-
+      Automation managed as code with Ansible, Grafana dashboards to watch it, and
+      S3 object storage on Aruna for data that outgrows the file system.
+    items: [Ansible, Grafana, Linux, S3 / Aruna, Bash]
